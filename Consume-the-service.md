@@ -1,5 +1,3 @@
-# Consume the service
-
 activate-power-mode provides a service so you can consume and register your own plugins, effects and flow.
 It's as easy as declare in your package's package.json the following:
 
