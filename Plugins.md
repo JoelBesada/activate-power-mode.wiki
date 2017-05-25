@@ -51,6 +51,7 @@ onComboExclamation(text) {}
 // When the combo reach a new maximum.
 onComboMaxStreak(maxStreak) {}
 ```
+ Explore the Api capabilities in the [Api](https://github.com/JoelBesada/activate-power-mode/wiki/Api) page.
 
 #### Example
 This plugin shakes the screen when new cursors are added.
