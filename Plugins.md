@@ -51,7 +51,9 @@ onComboExclamation(text) {}
 // When the combo reach a new maximum.
 onComboMaxStreak(maxStreak) {}
 ```
- Explore the Api capabilities in the [Api](https://github.com/JoelBesada/activate-power-mode/wiki/Api) page.
+Additionally your plugin object can define title and description properties to be shown when the users enable/disable the plugin.
+
+Explore the Api capabilities in the [Api](https://github.com/JoelBesada/activate-power-mode/wiki/Api) page.
 
 #### Example
 This plugin shakes the screen when new cursors are added.
