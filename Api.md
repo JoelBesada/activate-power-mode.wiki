@@ -57,6 +57,9 @@ The combo api lets you control the combo mode, these are the functions it provid
   // Gets the current combo mode level.
   getLevel() {}
 
+  // Gets the current streak count.
+  getCurrentStreak() {}
+
   // Gets whether or not the combo mode is enabled.
   isEnable() {}
 ```
