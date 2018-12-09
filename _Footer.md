@@ -1,1 +1,1 @@
-sa asd akjjkjkkdfdsfsdfasdfsdfsdfdsfadssd;lkfjakls;djfl;ksadjfl;skadjfalskdjfx,mvnzx,.cmnvweiruweqj;lkdsjfl;dsakjfadls;kfjasd
+So where can I find ready-made effects for alternative ？
